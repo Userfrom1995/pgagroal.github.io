@@ -3,6 +3,7 @@ import manualSidebar from "./sidebar.json";
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
+   base: "/pgagroal.github.io/",
    title: "pgagroal",
    description: "Documentation website for pgagroal",
    ignoreDeadLinks: [
